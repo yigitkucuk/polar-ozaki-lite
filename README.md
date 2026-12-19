@@ -5,7 +5,11 @@ Single-pass **`(3α + 17)n³`** Muon polar orthogonalization for NVIDIA H100 (SM
 > Paper: *"Breaking the 6α Barrier for Muon: Non-Commutativity Analysis and Single-Pass Polar-Ozaki-Lite"* — [`paper/main.pdf`](paper/main.pdf)
 
 <p align="center">
-  <img src="paper/figures/fig9_vs_standard_muon.png" width="100%" alt="Polar-Ozaki-Lite vs Polar Express and Polar Switch">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="paper/figures/fig9_vs_standard_muon_dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="paper/figures/fig9_vs_standard_muon_light.png">
+    <img src="paper/figures/fig9_vs_standard_muon_light.png" width="100%" alt="Polar-Ozaki-Lite vs Polar Express and Polar Switch">
+  </picture>
 </p>
 
 ## Quickstart
