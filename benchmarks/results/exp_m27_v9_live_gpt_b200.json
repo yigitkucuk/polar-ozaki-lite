@@ -1,0 +1,117 @@
+{
+  "gpu": "NVIDIA B200",
+  "l4_lat": {
+    "4096": {
+      "cute_fp16_ms": 0.2068,
+      "triton_fp16_ms": 0.2724,
+      "cute_fp8_live_ms": 0.2662,
+      "cute_fp8_preq_ms": 0.1741,
+      "single_fp16_ms": 0.0963,
+      "single_fp8_preq_ms": 0.0492,
+      "x_y_preq_vs_cute16": 1.19,
+      "x_single_fp8": 1.96
+    },
+    "8192": {
+      "cute_fp16_ms": 1.6251,
+      "triton_fp16_ms": 2.5068,
+      "cute_fp8_live_ms": 1.6547,
+      "cute_fp8_preq_ms": 1.1541,
+      "single_fp16_ms": 0.6861,
+      "single_fp8_preq_ms": 0.4403,
+      "x_y_preq_vs_cute16": 1.41,
+      "x_single_fp8": 1.56
+    },
+    "12288": {
+      "cute_fp16_ms": 5.8788,
+      "triton_fp16_ms": null,
+      "cute_fp8_live_ms": 5.2634,
+      "cute_fp8_preq_ms": 4.5875,
+      "single_fp16_ms": 3.0853,
+      "single_fp8_preq_ms": 1.3005,
+      "x_y_preq_vs_cute16": 1.28,
+      "x_single_fp8": 2.37
+    },
+    "16384": {
+      "cute_fp16_ms": 13.7329,
+      "triton_fp16_ms": null,
+      "cute_fp8_live_ms": 12.1119,
+      "cute_fp8_preq_ms": 10.9005,
+      "single_fp16_ms": 6.7881,
+      "single_fp8_preq_ms": 3.2799,
+      "x_y_preq_vs_cute16": 1.26,
+      "x_single_fp8": 2.07
+    }
+  },
+  "runs": {
+    "L4_FP8_w50": {
+      "mode": "l4_fp8",
+      "val": 5.1131,
+      "diverged": false,
+      "fail_step": null,
+      "o3": 3,
+      "n_aud": 720,
+      "o3_post": 3,
+      "n_post": 468,
+      "o30": 0,
+      "max_s": 1.1303,
+      "max_post": 1.1303,
+      "wall_s": 223.5
+    },
+    "OzL_225a_w50": {
+      "mode": "ozl_225a",
+      "val": null,
+      "diverged": true,
+      "fail_step": 479,
+      "o3": 126,
+      "n_aud": 504,
+      "o3_post": 126,
+      "n_post": 252,
+      "o30": 95,
+      "max_s": 75.1495,
+      "max_post": 75.1495,
+      "wall_s": 112.3
+    },
+    "OzL_2a_M1X2_w50": {
+      "mode": "ozl_2a_m1x2",
+      "val": 5.1138,
+      "diverged": false,
+      "fail_step": null,
+      "o3": 455,
+      "n_aud": 720,
+      "o3_post": 455,
+      "n_post": 468,
+      "o30": 326,
+      "max_s": 10.3201,
+      "max_post": 10.3201,
+      "wall_s": 206.2
+    },
+    "OzL_15a_MX1_w50": {
+      "mode": "ozl_15a_mx1",
+      "val": 5.1157,
+      "diverged": false,
+      "fail_step": null,
+      "o3": 460,
+      "n_aud": 720,
+      "o3_post": 460,
+      "n_post": 468,
+      "o30": 325,
+      "max_s": 10.5516,
+      "max_post": 10.5516,
+      "wall_s": 198.3
+    },
+    "OzL_FULL_FP8_w50": {
+      "mode": "ozl_full_fp8",
+      "val": null,
+      "diverged": true,
+      "fail_step": 51,
+      "o3": 0,
+      "n_aud": 252,
+      "o3_post": 0,
+      "n_post": 0,
+      "o30": 0,
+      "max_s": 1.0813,
+      "max_post": 0.0,
+      "wall_s": 19.6
+    }
+  }
+}

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "polar-ozaki-lite"
+version = "0.1.0"
+description = "Single-pass (3a+17)n^3 Muon polar orthogonalization on Hopper and Blackwell GPUs."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "Yigit Kucuk" }]
+dependencies = []
+
+[project.optional-dependencies]
+cuda = [
+    "torch>=2.6",
+    "triton>=3.9.0",
+    "quack-kernels>=0.6.5",
+    "nvidia-cutlass-dsl>=4.8.0",
+    "polar-switch @ git+https://github.com/zhehangdu/polar-switch.git",
+]
+
+[tool.setuptools.packages.find]
+include = ["polar_ozaki_lite*"]

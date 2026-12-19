@@ -1,0 +1,23 @@
+{
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "cc": [
+    9,
+    0
+  ],
+  "cublaslt_fp8": {
+    "FP8_E4M3": {
+      "gauss_bias": 0.0,
+      "gauss_std": 0.0,
+      "gauss_rel_pct": 0.0,
+      "log3_bias": 0.0,
+      "log3_rel_pct": 0.0
+    },
+    "FP8_E5M2": "ERR:Multiplication of two Float8_e5m2 matrices is not supported"
+  },
+  "tf32_clean": {
+    "mean_bias": -4.951827138463321e-05,
+    "std_bias": 6.997383872282162e-07,
+    "rel_pct": 0.004955
+  },
+  "dot_scaled": null
+}

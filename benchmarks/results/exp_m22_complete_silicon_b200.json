@@ -1,0 +1,55 @@
+{
+  "gpu": "NVIDIA B200",
+  "cc": [
+    10,
+    0
+  ],
+  "cublaslt_e4m3_x_e5m2_n16": {
+    "diag_mean": 255.06544961966574,
+    "mean_bias": -0.0009500626474618912,
+    "rel_pct": 0.000372
+  },
+  "e5m2_n16_raw": {
+    "rel_pct": 0.000314,
+    "mean_bias": -0.0008020808427318116
+  },
+  "e5m2_n16_promo128": {
+    "rel_pct": 0.000314,
+    "mean_bias": -0.0008020808427318116
+  },
+  "e4m3_n16_promo_sweep": {
+    "bk32": {
+      "mean_bias": -0.0008621066808700562,
+      "rel_pct": 0.000337
+    },
+    "bk64": {
+      "mean_bias": -0.0008621066808700562,
+      "rel_pct": 0.000337
+    },
+    "bk128": {
+      "mean_bias": -0.0008621066808700562,
+      "rel_pct": 0.000337
+    },
+    "bk256": {
+      "mean_bias": -0.0008621066808700562,
+      "rel_pct": 0.000337
+    },
+    "cublaslt": {
+      "mean_bias": -0.0008621066808700562,
+      "rel_pct": 0.000337
+    }
+  },
+  "nvfp4_probe": {
+    "ptx": [
+      "@%p8 tcgen05.mma.cta_group::1.kind::mxf4nvf4.block_scale.block16 [ %r263 + 0 ], %rd30, %rd31, %r105, [ %r106 + 0 ], [ %r107 + 0 ], %p15;",
+      "@%p8 tcgen05.mma.cta_group::1.kind::mxf4nvf4.block_scale.block16 [ %r263 + 0 ], %rd32, %rd33, %r105, [ %r108 + 0 ], [ %r109 + 0 ], %p9;"
+    ],
+    "ratios": {
+      "16": 1.0,
+      "18": 1.0,
+      "20": 0.0
+    }
+  },
+  "mxfp6_e2m3": "ERR:at 11:12:\ndef probe_fp6(A_ptr, B_ptr, SA_ptr, SB_ptr, C_ptr, KT_BYTES: tl.constexpr, BK_BYTES: tl.constexpr, FMT: tl.constexpr):\n    om = tl.arange(0, 128); on = tl.arange(0, 64)\n    c = tl.zeros((128, 64), dtype=tl.float32)\n    for kb in range(0, KT_BYTES, BK_BYTES):\n        ok = kb + tl.arange(0, BK_BYTES)\n        osb = (kb // 32) + tl.arange(0, BK_BYTES // 32)\n        a = tl.load(A_ptr + om[:, None]*KT_BYTES + ok[None, :])\n        b = tl.load(B_ptr + ok[:, None]*64 + on[None, :])\n        sa = tl.load(SA_ptr + om[:, None]*(KT_BYTES//32) + osb[None, :])\n        sb = tl.load(SB_ptr + on[:, None]*(KT_BYTES//32) + osb[None, :])\n        c = tl.dot_scaled(a, sa, FMT, b, sb, FMT, acc=c)\n            ^\nNYI: lhs_format e2m3",
+  "mxfp6_e3m2": "ERR:at 11:12:\ndef probe_fp6(A_ptr, B_ptr, SA_ptr, SB_ptr, C_ptr, KT_BYTES: tl.constexpr, BK_BYTES: tl.constexpr, FMT: tl.constexpr):\n    om = tl.arange(0, 128); on = tl.arange(0, 64)\n    c = tl.zeros((128, 64), dtype=tl.float32)\n    for kb in range(0, KT_BYTES, BK_BYTES):\n        ok = kb + tl.arange(0, BK_BYTES)\n        osb = (kb // 32) + tl.arange(0, BK_BYTES // 32)\n        a = tl.load(A_ptr + om[:, None]*KT_BYTES + ok[None, :])\n        b = tl.load(B_ptr + ok[:, None]*64 + on[None, :])\n        sa = tl.load(SA_ptr + om[:, None]*(KT_BYTES//32) + osb[None, :])\n        sb = tl.load(SB_ptr + on[:, None]*(KT_BYTES//32) + osb[None, :])\n        c = tl.dot_scaled(a, sa, FMT, b, sb, FMT, acc=c)\n            ^\nNYI: lhs_format e3m2"
+}

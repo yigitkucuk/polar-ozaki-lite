@@ -1,0 +1,65 @@
+{
+  "gpu": "NVIDIA B200",
+  "bf16_lat": {
+    "4096x16384": {
+      "PE_bf16_stock": 4.3643,
+      "PE_bf16_sym": 3.4904,
+      "OzL64_bf16io_cast": 1.6822,
+      "OzL64_bf16io_nocast": 1.5944,
+      "x_vs_stock_cast": 2.59,
+      "x_vs_sym_cast": 2.07,
+      "norm_pe": 64.58,
+      "norm_oz": 66.25
+    },
+    "4096x65536": {
+      "PE_bf16_stock": 16.1901,
+      "PE_bf16_sym": 12.7437,
+      "OzL64_bf16io_cast": 3.6022,
+      "OzL64_bf16io_nocast": 3.492,
+      "x_vs_stock_cast": 4.49,
+      "x_vs_sym_cast": 3.54,
+      "norm_pe": 63.24,
+      "norm_oz": 65.84
+    },
+    "4096x98304": {
+      "PE_bf16_stock": 24.0435,
+      "PE_bf16_sym": 18.9319,
+      "OzL64_bf16io_cast": 4.7909,
+      "OzL64_bf16io_nocast": 4.6411,
+      "x_vs_stock_cast": 5.02,
+      "x_vs_sym_cast": 3.95,
+      "norm_pe": 62.39,
+      "norm_oz": 66.04
+    },
+    "4096x131072": {
+      "PE_bf16_stock": 31.8374,
+      "PE_bf16_sym": 24.8899,
+      "OzL64_bf16io_cast": 6.1171,
+      "OzL64_bf16io_nocast": 5.9261,
+      "x_vs_stock_cast": 5.2,
+      "x_vs_sym_cast": 4.07,
+      "norm_pe": 60.92,
+      "norm_oz": 66.29
+    },
+    "7168x18432": {
+      "PE_bf16_stock": 16.6261,
+      "PE_bf16_sym": 13.2074,
+      "OzL64_bf16io_cast": 7.3955,
+      "OzL64_bf16io_nocast": 7.2979,
+      "x_vs_stock_cast": 2.25,
+      "x_vs_sym_cast": 1.79,
+      "norm_pe": 85.26,
+      "norm_oz": 86.78
+    },
+    "8192x65536": {
+      "PE_bf16_stock": 66.2568,
+      "PE_bf16_sym": 52.5752,
+      "OzL64_bf16io_cast": 17.5603,
+      "OzL64_bf16io_nocast": 17.5856,
+      "x_vs_stock_cast": 3.77,
+      "x_vs_sym_cast": 2.99,
+      "norm_pe": 90.94,
+      "norm_oz": 93.99
+    }
+  }
+}

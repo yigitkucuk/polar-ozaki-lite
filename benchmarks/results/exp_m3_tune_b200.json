@@ -1,0 +1,89 @@
+{
+  "gpu": "NVIDIA B200",
+  "line4_y": {
+    "1024": {
+      "oz2_128x128x64_w8s3": 0.0163,
+      "oz2_128x256x64_w8s3": 0.0186,
+      "oz2_256x128x64_w8s3": "ERR:out of resource: shared memory, Required: 245792, Hardware limit: 232448. Reducing block sizes or `num_stages` may help.",
+      "oz2_128x256x64_w8s4": "ERR:out of resource: shared memory, Required: 262176, Hardware limit: 232448. Reducing block sizes or `num_stages` may help.",
+      "oz2_128x128x64_w4s4": 0.0149,
+      "oz2_128x128x32_w4s4": 0.0194,
+      "oz2_128x128x64_w8s4": 0.0166,
+      "cat_128x256x64_w8s3": 0.0228,
+      "cat_128x128x64_w8s3": 0.0186,
+      "quack_2call_fp32": {
+        "ms": 0.0246,
+        "max_err": 6.103515625e-05
+      },
+      "cublas_2call_fp32": "NA:RuntimeError",
+      "cublas_2call_f16": {
+        "ms": 0.0138,
+        "max_err": 0.0001220703125
+      },
+      "floor_1limb_quack": 0.0131,
+      "floor_1limb_cublas": 0.0088
+    },
+    "2048": {
+      "oz2_128x128x64_w8s3": 0.0449,
+      "oz2_128x256x64_w8s3": 0.0299,
+      "oz2_256x128x64_w8s3": "ERR:out of resource: shared memory, Required: 245792, Hardware limit: 232448. Reducing block sizes or `num_stages` may help.",
+      "oz2_128x256x64_w8s4": "ERR:out of resource: shared memory, Required: 262176, Hardware limit: 232448. Reducing block sizes or `num_stages` may help.",
+      "oz2_128x128x64_w4s4": 0.0429,
+      "oz2_128x128x32_w4s4": 0.0476,
+      "oz2_128x128x64_w8s4": 0.0449,
+      "cat_128x256x64_w8s3": 0.0385,
+      "cat_128x128x64_w8s3": 0.0415,
+      "quack_2call_fp32": {
+        "ms": 0.0375,
+        "max_err": 0.0001220703125
+      },
+      "cublas_2call_fp32": "NA:RuntimeError",
+      "cublas_2call_f16": {
+        "ms": 0.0326,
+        "max_err": 0.0001220703125
+      },
+      "floor_1limb_quack": 0.0191,
+      "floor_1limb_cublas": 0.019
+    },
+    "4096": {
+      "oz2_128x128x64_w8s3": 0.2724,
+      "oz2_128x256x64_w8s3": 0.1952,
+      "oz2_256x128x64_w8s3": "ERR:out of resource: shared memory, Required: 245792, Hardware limit: 232448. Reducing block sizes or `num_stages` may help.",
+      "oz2_128x256x64_w8s4": "ERR:out of resource: shared memory, Required: 262176, Hardware limit: 232448. Reducing block sizes or `num_stages` may help.",
+      "oz2_128x128x64_w4s4": 0.2539,
+      "oz2_128x128x32_w4s4": 0.3524,
+      "oz2_128x128x64_w8s4": 0.2761,
+      "cat_128x256x64_w8s3": 0.2816,
+      "cat_128x128x64_w8s3": 0.2762,
+      "quack_2call_fp32": {
+        "ms": 0.2003,
+        "max_err": 0.000244140625
+      },
+      "cublas_2call_fp32": "NA:RuntimeError",
+      "cublas_2call_f16": {
+        "ms": 0.1949,
+        "max_err": 0.000244140625
+      },
+      "floor_1limb_quack": 0.1047,
+      "floor_1limb_cublas": 0.1027
+    }
+  },
+  "line2_g0": {
+    "2048x8192": {
+      "triton_128x128x64_w8s3": 0.0506,
+      "quack_fp32_plus_split": 0.056,
+      "floor_quack_fp16": 0.0478
+    },
+    "4096x16384": {
+      "triton_128x128x64_w8s3": 0.5106,
+      "quack_fp32_plus_split": 0.2252,
+      "floor_quack_fp16": 0.1984
+    },
+    "4096x65536": {
+      "triton_128x128x64_w8s3": 2.0781,
+      "quack_fp32_plus_split": 0.829,
+      "floor_quack_fp16": 0.9449
+    }
+  },
+  "quack_gemm_sym_sig": "(A: torch.Tensor | quack.blockscaled.operand.BlockScaledOperand, B: torch.Tensor | quack.blockscaled.operand.BlockScaledOperand, C: Optional[torch.Tensor] = None, out: Optional[torch.Tensor] = None, out_dtype: Optional[torch.dtype] = None, dynamic_scheduler: bool = False, alpha: float | torch.Tensor = 1.0, beta: float | torch.Tensor = 1.0, split_k: Optional[int] = 1, split_k_mode: int = <SplitKMode.SERIAL: 0>) -> Tuple[Optional[torch.Tensor], torch.Tensor]"
+}

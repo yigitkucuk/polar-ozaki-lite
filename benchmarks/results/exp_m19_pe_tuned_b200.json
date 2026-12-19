@@ -1,0 +1,189 @@
+{
+  "gpu": "NVIDIA B200",
+  "cc": [
+    10,
+    0
+  ],
+  "circuits": {
+    "JORDAN": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "POLAR_EXPRESS": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "PS2_11111": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "PS2_4111": [
+      4,
+      1,
+      1,
+      1
+    ],
+    "PS2_512": [
+      5,
+      1,
+      2
+    ],
+    "PS2_54": [
+      5,
+      4
+    ],
+    "PS2_55": [
+      5,
+      5
+    ],
+    "PS2_64": [
+      6,
+      4
+    ],
+    "PS3_54": [
+      5,
+      4
+    ],
+    "PS3_55": [
+      5,
+      5
+    ],
+    "PS3_64": [
+      6,
+      4
+    ]
+  },
+  "y_bench": {
+    "4096": {
+      "quack_2call_ms": 0.2,
+      "triton_tuned_ms": 0.2559,
+      "best_cfg": [
+        128,
+        128,
+        64,
+        8,
+        8,
+        4
+      ]
+    },
+    "7168": {
+      "quack_2call_ms": 1.0053,
+      "triton_tuned_ms": 1.4836,
+      "best_cfg": [
+        128,
+        128,
+        64,
+        8,
+        8,
+        3
+      ]
+    },
+    "8192": {
+      "quack_2call_ms": 1.488,
+      "triton_tuned_ms": 2.3127,
+      "best_cfg": [
+        128,
+        128,
+        64,
+        8,
+        8,
+        4
+      ]
+    }
+  },
+  "bench": {
+    "4096x16384": {
+      "PE_stock_torch": 4.839,
+      "PE_cute_sym": 3.5624,
+      "PS3_55": 1.6707,
+      "OzL_s65_pure": 1.4278,
+      "OzL_s65_triton": 1.7551,
+      "x_vs_PE_stock": 3.39,
+      "x_vs_PE_cute": 2.5,
+      "x_vs_PS3": 1.17
+    },
+    "4096x65536": {
+      "PE_stock_torch": 17.6187,
+      "PE_cute_sym": 13.7646,
+      "PS3_55": 5.868,
+      "OzL_s65_pure": 3.6217,
+      "OzL_s65_triton": 3.6396,
+      "x_vs_PE_stock": 4.86,
+      "x_vs_PE_cute": 3.8,
+      "x_vs_PS3": 1.62
+    },
+    "4096x98304": {
+      "PE_stock_torch": 25.841,
+      "PE_cute_sym": 20.4478,
+      "PS3_55": 8.5251,
+      "OzL_s65_pure": 4.9002,
+      "OzL_s65_triton": 4.9309,
+      "x_vs_PE_stock": 5.27,
+      "x_vs_PE_cute": 4.17,
+      "x_vs_PS3": 1.74
+    },
+    "4096x131072": {
+      "PE_stock_torch": 34.2541,
+      "PE_cute_sym": 27.0138,
+      "PS3_55": 11.0469,
+      "OzL_s65_pure": 6.2423,
+      "OzL_s65_triton": 6.1932,
+      "x_vs_PE_stock": 5.53,
+      "x_vs_PE_cute": 4.36,
+      "x_vs_PS3": 1.78
+    },
+    "7168x18432": {
+      "PE_stock_torch": 18.1059,
+      "PE_cute_sym": 13.476,
+      "PS3_55": 7.8553,
+      "OzL_s65_pure": 7.6905,
+      "OzL_s65_triton": 7.6863,
+      "x_vs_PE_stock": 2.36,
+      "x_vs_PE_cute": 1.75,
+      "x_vs_PS3": 1.02
+    },
+    "8192x65536": {
+      "PE_stock_torch": 73.27,
+      "PE_cute_sym": 55.7774,
+      "PS3_55": 25.8262,
+      "OzL_s65_pure": 18.5223,
+      "OzL_s65_triton": 19.6125,
+      "x_vs_PE_stock": 3.96,
+      "x_vs_PE_cute": 3.01,
+      "x_vs_PS3": 1.39
+    }
+  },
+  "short_res": {
+    "PS3_54": {
+      "lens": [
+        5,
+        4
+      ],
+      "o3": 24,
+      "o30": 0,
+      "inf": 0,
+      "max": 1.1801,
+      "worst": "log(0,-9)"
+    },
+    "PS3_64": {
+      "lens": [
+        6,
+        4
+      ],
+      "o3": 0,
+      "o30": 0,
+      "inf": 0,
+      "max": 1.073,
+      "worst": "mix(-10)"
+    }
+  }
+}

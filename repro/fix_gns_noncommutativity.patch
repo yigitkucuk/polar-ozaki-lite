@@ -1,0 +1,27 @@
+diff --git a/README.md b/README.md
+--- a/README.md
++++ b/README.md
+@@ -33,7 +33,7 @@
+ >      - $R_2 \gets XX^\top$
+ >      - $Q_2 \gets I$
+ >    - $Z_t \gets b_t R_{t-1} + c_t R_{t-1}^2$
+->    - $Q_t \gets Q_{t-1} Z_t + a_t Q_{t-1}$
++>    - $Q_t \gets Z_t Q_{t-1} + a_t Q_{t-1}$ &emsp; // Left-applied for $n \leq m$ ($X \gets Q X$); use $Q_{t-1} Z_t + a_t Q_{t-1}$ if $X \gets X Q$
+ >    - $RZ_t \gets R_{t-1} Z_t + a_t R_{t-1}$
+ >    - $R_t \gets Z_t (RZ_t) + a_t (RZ_t)$
+ > 7. $X \gets Q_4 X$
+diff --git a/gram_newton_schulz/gram_newton_schulz.py b/gram_newton_schulz/gram_newton_schulz.py
+--- a/gram_newton_schulz/gram_newton_schulz.py
++++ b/gram_newton_schulz/gram_newton_schulz.py
+@@ -59,7 +59,10 @@ def _make_compiled_gram(ops, ns_coefficients, gram_newton_schulz_reset_iterations,
+             if i == 0 or i in gram_newton_schulz_reset_iterations:
+                 Q = Z + a * I
+             else:
+-                Q = ops.sym_baddbmm(Q, Z, C=Q, beta=a)
++                if tall_skinny:
++                    Q = ops.mm_add(Q, Z, C=Q, beta=a)
++                else:
++                    Q = ops.mm_add(Z, Q, C=Q, beta=a)
+             if i < len(ns_coefficients) - 1 and i + 1 not in gram_newton_schulz_reset_iterations:
+                 RZ = ops.sym_baddbmm(R, Z, C=R, beta=a)
+                 R = ops.sym_baddbmm(Z, RZ, C=RZ, beta=a)

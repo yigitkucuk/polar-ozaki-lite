@@ -1,0 +1,84 @@
+{
+  "gpu": "NVIDIA B200",
+  "ps_res": {
+    "PS2_55_S65_wide": {
+      "o3": 0,
+      "o30": 0,
+      "inf": 0,
+      "max": 1.1081,
+      "worst": "mix(-10)"
+    },
+    "PS2_55_S65_tall": {
+      "o3": 0,
+      "o30": 0,
+      "inf": 0,
+      "max": 1.1081,
+      "worst": "mix(-10)"
+    },
+    "PS2_64_S65_wide": {
+      "o3": 0,
+      "o30": 0,
+      "inf": 0,
+      "max": 1.0903,
+      "worst": "rank2+0"
+    },
+    "PS2_64_S65_tall": {
+      "o3": 0,
+      "o30": 0,
+      "inf": 0,
+      "max": 1.0903,
+      "worst": "rank2+0"
+    },
+    "PS2_64_S1_wide": {
+      "o3": 1,
+      "o30": 0,
+      "inf": 0,
+      "max": 1.1227,
+      "worst": "2+tail"
+    },
+    "PS2_64_S1_tall": {
+      "o3": 1,
+      "o30": 0,
+      "inf": 0,
+      "max": 1.1227,
+      "worst": "2+tail"
+    }
+  },
+  "bf16_lat": {
+    "4096x16384": {
+      "PE_bf16_stock": 3.5725,
+      "PE_bf16_sym": 2.8532,
+      "OzL_bf16io_64": 1.1663,
+      "x_vs_stock": 3.06,
+      "x_vs_sym": 2.45
+    },
+    "4096x65536": {
+      "PE_bf16_stock": 13.269,
+      "PE_bf16_sym": 10.5127,
+      "OzL_bf16io_64": 2.6228,
+      "x_vs_stock": 5.06,
+      "x_vs_sym": 4.01
+    },
+    "4096x131072": {
+      "PE_bf16_stock": 26.2614,
+      "PE_bf16_sym": 20.0024,
+      "OzL_bf16io_64": 3.9377,
+      "x_vs_stock": 6.67,
+      "x_vs_sym": 5.08
+    },
+    "7168x18432": {
+      "PE_bf16_stock": 13.4612,
+      "PE_bf16_sym": 11.1176,
+      "OzL_bf16io_64": 5.9322,
+      "x_vs_stock": 2.27,
+      "x_vs_sym": 1.87
+    },
+    "8192x65536": {
+      "PE_bf16_stock": 55.0597,
+      "PE_bf16_sym": 44.2159,
+      "OzL_bf16io_64": 12.3869,
+      "x_vs_stock": 4.44,
+      "x_vs_sym": 3.57
+    }
+  }
+}
