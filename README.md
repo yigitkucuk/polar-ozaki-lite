@@ -2,7 +2,7 @@
 
 Single-pass **`(3α + 17)n³`** Muon polar orthogonalization for NVIDIA H100 (SM 9.0) and B200 (SM 10.0), breaking the `6αn³` rectangular floor of Gram Newton–Schulz (GNS / Dion3) and Polar Switch (`PS3-55`).
 
-[Website](https://yigitkucuk.com/polar-ozaki-lite/) · [Paper (`main.pdf`, 23 pp.)](paper/main.pdf) · [Benchmarks (`50` raw JSONs)](benchmarks/results) · [4-line GNS Fix](repro/fix_gns_noncommutativity.patch) · [License (MIT)](LICENSE)
+[Website](https://yigitkucuk.com/polar-ozaki-lite/) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25425274) · [Paper (`main.pdf`, 23 pp.)](paper/main.pdf) · [Benchmarks (`50` raw JSONs)](benchmarks/results) · [4-line GNS Fix](repro/fix_gns_noncommutativity.patch) · [License (MIT)](LICENSE)
 
 <p align="center">
   <picture>
@@ -110,6 +110,7 @@ paper/              # v9 preprint (main.pdf) & transparent light/dark figures
   author  = {Kucuk, Yigit},
   year    = {2026},
   month   = {December},
+  doi     = {10.5281/zenodo.25425274},
   url     = {https://yigitkucuk.com/polar-ozaki-lite/},
   note    = {Preprint (cs.NA / cs.LG), v9}
 }
