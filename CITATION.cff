@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use polar-ozaki-lite or its H100/B200 benchmark logs, please cite this work."
+title: "Breaking the 6-alpha Barrier for Muon: Non-Commutativity Analysis and Single-Pass Polar-Ozaki-Lite"
+authors:
+  - family-names: Kucuk
+    given-names: Yigit
+version: 0.1.0
+date-released: 2026-12-19
+license: MIT
+repository-code: "https://github.com/yigitkucuk/polar-ozaki-lite"
+keywords:
+  - muon
+  - newton-schulz
+  - polar-decomposition
+  - hopper
+  - blackwell
+  - fp8
+  - nvfp4
