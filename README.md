@@ -2,7 +2,7 @@
 
 Single-pass **`(3α + 17)n³`** Muon polar orthogonalization for NVIDIA H100 (SM 9.0) and B200 (SM 10.0), breaking the `6αn³` rectangular floor of Gram Newton–Schulz (GNS / Dion3) and Polar Switch (`PS3-55`).
 
-[Paper (`main.pdf`, 23 pp.)](paper/main.pdf) · [Benchmarks (`50` raw JSONs)](benchmarks/results) · [4-line GNS Fix](repro/fix_gns_noncommutativity.patch) · [License (MIT)](LICENSE)
+[Website](https://yigitkucuk.com/polar-ozaki-lite/) · [Paper (`main.pdf`, 23 pp.)](paper/main.pdf) · [Benchmarks (`50` raw JSONs)](benchmarks/results) · [4-line GNS Fix](repro/fix_gns_noncommutativity.patch) · [License (MIT)](LICENSE)
 
 <p align="center">
   <picture>
@@ -105,13 +105,12 @@ paper/              # v9 preprint (main.pdf) & transparent light/dark figures
 ## Citation
 
 ```bibtex
-@misc{kucuk2026polarozakilite,
-  author       = {Kucuk, Yigit},
-  title        = {Breaking the {$6\alpha$} Barrier for {Muon}: Non-Commutativity Analysis and Single-Pass {Polar-Ozaki-Lite}},
-  year         = {2026},
-  month        = dec,
-  howpublished = {Preprint},
-  url          = {https://github.com/yigitkucuk/polar-ozaki-lite}
+@article{yigit2026polarozakilite,
+  title   = {Breaking the {$6\alpha$} Barrier for {Muon}: Non-Commutativity Analysis and Single-Pass {Polar-Ozaki-Lite}},
+  author  = {Kucuk, Yigit},
+  year    = {2026},
+  month   = {December},
+  url     = {https://yigitkucuk.com/polar-ozaki-lite/},
+  note    = {Preprint (cs.NA / cs.LG), v9}
 }
 ```
-*(Will add Zenodo DOI / arXiv ID once posted.)*
